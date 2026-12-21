@@ -102,39 +102,24 @@ export const organisingCommittee = {
 
 export const technicalProgrammeCommittee = [
   {
-    id: 'tpc1',
-    name: '[TPC Member Name]',
-    affiliation: '[Institution / University]',
+    id: "tpc1",
+    name: "Dr. P. Susheelkumar Sreedharan",
+    designation: "Professor (ECE)",
+    affiliation: "CMR Institute of Technology, Bengaluru",
     photo: null,
   },
   {
-    id: 'tpc2',
-    name: '[TPC Member Name]',
-    affiliation: '[Institution / University]',
+    id: "tpc2",
+    name: "Dr. Geetanjali Pinto",
+    designation: "Professor & I/c Director",
+    affiliation: "SASMIRA'S Business School, Mumbai",
     photo: null,
   },
   {
-    id: 'tpc3',
-    name: '[TPC Member Name]',
-    affiliation: '[Institution / University]',
-    photo: null,
-  },
-  {
-    id: 'tpc4',
-    name: '[TPC Member Name]',
-    affiliation: '[Institution / University]',
-    photo: null,
-  },
-  {
-    id: 'tpc5',
-    name: '[TPC Member Name]',
-    affiliation: '[Institution / University]',
-    photo: null,
-  },
-  {
-    id: 'tpc6',
-    name: '[TPC Member Name]',
-    affiliation: '[Institution / University]',
+    id: "tpc3",
+    name: "Dr. K. Vengatesan",
+    designation: "Professor & Head of Department of CSE (AI)",
+    affiliation: "School of Engineering, Dayanand Sagar University, Bangalore",
     photo: null,
   },
 ];
