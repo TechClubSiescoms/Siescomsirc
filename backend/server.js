@@ -26,6 +26,7 @@ app.use(
 // CORS configuration - Hardcoded frontend URLs
 const allowedOrigins = [
   'https://icbd.vercel.app',
+  'https://siescomsirc.vercel.app',
   'http://localhost:5173',
 ];
 
