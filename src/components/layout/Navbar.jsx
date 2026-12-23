@@ -72,7 +72,7 @@ export function Navbar() {
             className="text-white font-bold text-sm"
             style={{ fontFamily: 'var(--font-serif)' }}
           >
-            IC-NBITS 2027
+            IC-BD 2027
           </span>
 
           <button
