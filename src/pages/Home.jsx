@@ -23,7 +23,7 @@ export function Home() {
     <main id="main-content" tabIndex={-1}>
       <Hero />
       <QuickInfoBar />
-      <ConferencePeople />
+      {/* <ConferencePeople /> */}
       <PublicationOpportunities/>
       <About />
       <Pillars />
