@@ -15,14 +15,14 @@ export const organisingCommittee = {
     {
       id: 'cv1',
       name: 'Dr. Neha Chopade',
-      role: 'Conference Convenor',
+      role: 'IT',
       photo: '/committee/Dr. Neha Chopade.jpg',
       contact: '+91 9820559754',
     },
     {
       id: 'cv2',
       name: 'Dr. Rajesh Chouksey',
-      role: 'Conference Convenor',
+      role: 'Management',
       photo: '/committee/Dr Rajesh Chouksey.jpg',
       contact: '+91 70201 38282',
     },
@@ -30,74 +30,74 @@ export const organisingCommittee = {
 
   jointConvenors: [],
 
-  members: [
-    {
-      id: 'm1',
-      name: 'Dr. Shalini Gulecha',
-      role: 'Member',
-      photo: '/committee/dr_shalini.jpg',
-    },
-    {
-      id: 'm2',
-      name: 'Dr. Abhishek Deokule',
-      role: 'Member',
-      photo: '/committee/AbhishekDeokule.png',
-    },
-    {
-      id: 'm3',
-      name: 'Dr. Pankaj Srivastava',
-      role: 'Member',
-      photo: '/committee/prof_pankaj.jpg',
-    },
-    {
-      id: 'm4',
-      name: 'Dr. Sarita Kumari',
-      role: 'Member',
-      photo: '/committee/dr_sarita.jpg',
-    },
-    {
-      id: 'm5',
-      name: 'Dr. L. S. Swasthimathi',
-      role: 'Member',
-      photo: '/committee/dr_swasthi.jpg',
-    },
-    {
-      id: 'm6',
-      name: 'Dr. Sanju Gupta',
-      role: 'Member',
-      photo: '/committee/Dr. Sanju Gupta.jpg',
-    },
-    {
-      id: 'm7',
-      name: 'Mr. Manoj Bagesar',
-      role: 'Member',
-      photo: '/committee/Manoj Bagesar.jpg',
-    },
-    {
-      id: 'm8',
-      name: 'Dr. Aditya Sontakke',
-      role: 'Member',
-      photo: '/committee/Aditya Sontakke.png',
-    },
-    {
-      id: 'm9',
-      name: 'Mr. Pankaj Raibagkar',
-      role: 'Member',
-      photo: '/committee/pankaj raibagkar.jpg',
-    },
-    {
-      id: 'm10',
-      name: 'Dr. Saraswathy Muralidharan',
-      role: 'Member',
-      photo: "/committee/Saraswati.png",
-    },
-    {
-      id: 'm11',
-      name: 'Dr. Ira Kumar',
-      role: 'Member',
-      photo: '/committee/ira kumar.png',
-    },
-  ],
+members: [
+  {
+    id: 'm1',
+    name: 'Dr. Shalini Gulecha',
+    role: 'Member',
+    photo: '/committee/dr_shalini.jpg',
+  },
+  {
+    id: 'm2',
+    name: 'Dr. Pankaj Srivastava',
+    role: 'Member',
+    photo: '/committee/prof_pankaj.jpg',
+  },
+  {
+    id: 'm3',
+    name: 'Dr. Sarita Kumari',
+    role: 'Member',
+    photo: '/committee/dr_sarita.jpg',
+  },
+  {
+    id: 'm4',
+    name: 'Mr. Manoj Bagesar',
+    role: 'Member',
+    photo: '/committee/Manoj Bagesar.jpg',
+  },
+  {
+    id: 'm5',
+    name: 'Dr. L. S. Swasthimathi',
+    role: 'Member',
+    photo: '/committee/dr_swasthi.jpg',
+  },
+  {
+    id: 'm6',
+    name: 'Dr. Ira Kumar',
+    role: 'Member',
+    photo: '/committee/ira kumar.png',
+  },
+  {
+    id: 'm7',
+    name: 'Dr. Pankaj Raibagkar',
+    role: 'Member',
+    photo: '/committee/pankaj raibagkar.jpg',
+  },
+  {
+    id: 'm8',
+    name: 'Dr. Aditya Sontakke',
+    role: 'Member',
+    photo: '/committee/Aditya Sontakke.png',
+  },
+  {
+    id: 'm9',
+    name: 'Dr. Saraswathy Muralidharan',
+    role: 'Member',
+    photo: '/committee/Saraswati.png',
+  },
+  {
+    id: 'm10',
+    name: 'Dr. Sanju Gupta',
+    role: 'Member',
+    photo: '/committee/Dr. Sanju Gupta.jpg',
+  },
+  {
+    id: 'm11',
+    name: 'Dr. Abhishek Deokule',
+    role: 'Member',
+    photo: '/committee/AbhishekDeokule.png',
+  },
+],
 };
 
 export const technicalProgrammeCommittee = [
