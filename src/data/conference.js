@@ -19,7 +19,7 @@ export const conference = {
 
   
   mode: 'Hybrid',
-  dates: '2nd & 3rd April 2027',
+  dates: '23rd & 24th April 2027',
   venue: 'SIESCOMS, Nerul',
   city: 'Navi Mumbai',
 
