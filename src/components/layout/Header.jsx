@@ -62,7 +62,7 @@ export function Header() {
             }}
             className="rounded-full border border-[#E5A82B]/60 bg-cream px-4 py-1.5 text-[11px] font-serif font-bold tracking-wide text-navy sm:text-xs"
           >
-            2nd & 3rd April 2027
+            23rd & 24th April 2027
           </motion.span>
         </div>
 
