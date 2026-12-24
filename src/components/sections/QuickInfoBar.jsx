@@ -7,7 +7,7 @@ const stats = [
     id: "date",
     Icon: Calendar,
     label: "DATE",
-    value: " 2nd & 3rd April 2027",
+    value: " 23rd & 24th April 2027",
   },
   {
     id: "mode",
