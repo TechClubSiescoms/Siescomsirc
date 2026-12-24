@@ -40,7 +40,7 @@ export const importantDates = [
   {
     id: 7,
     event: 'Conference Date',
-    date: '24rd April 2027',
+    date: '24th April 2027',
     status: 'upcoming',
   },
 ];
