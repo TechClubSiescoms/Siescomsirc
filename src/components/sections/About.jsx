@@ -37,7 +37,7 @@ const campusImages = [
 
 
 const bullets = [
-  '2nd & 3rd April 2027',
+  '23rd & 24th April 2027',
   'Six interdisciplinary conference tracks',
   'A global platform for research, innovation and collaboration',
 ];
